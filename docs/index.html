@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prototype SPK SAW - UMKM Bakso Onny</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- RADIO CONTROLS -->
+<input type="radio" name="view" id="view-login" class="panel-switch" checked>
+<input type="radio" name="view" id="view-app"   class="panel-switch">
+
+<input type="radio" name="tab" id="tab-dashboard"  class="panel-switch" checked>
+<input type="radio" name="tab" id="tab-produk"     class="panel-switch">
+<input type="radio" name="tab" id="tab-kriteria"   class="panel-switch">
+<input type="radio" name="tab" id="tab-bobot"      class="panel-switch">
+<input type="radio" name="tab" id="tab-alternatif" class="panel-switch">
+<input type="radio" name="tab" id="tab-penilaian"  class="panel-switch">
+<input type="radio" name="tab" id="tab-saw"        class="panel-switch">
+<input type="radio" name="tab" id="tab-harjual"    class="panel-switch">
+<input type="radio" name="tab" id="tab-laporan"    class="panel-switch">
+
+
+<!-- ============================================================
+     HALAMAN LOGIN
+     ============================================================ -->
+<div class="view-login-page">
+
+  <!-- Kiri: Brand & Fitur -->
+  <div class="login-left">
+    <div class="login-brand-box">
+      <div class="login-brand-icon">SPK</div>
+      <div class="login-brand-title">SPK Bakso Onny</div>
+      <div class="login-brand-sub">
+        Sistem Pendukung Keputusan<br>Penentuan Harga Jual Produk
+      </div>
+    </div>
+
+    <div class="login-features">
+      <div class="login-feature-item">
+        <span class="fi-bullet">*</span>
+        <span>Metode Simple Additive Weighting (SAW)</span>
+      </div>
+      <div class="login-feature-item">
+        <span class="fi-bullet">*</span>
+        <span>Analisis Multi-Kriteria Terstruktur</span>
+      </div>
+      <div class="login-feature-item">
+        <span class="fi-bullet">*</span>
+        <span>Estimasi Harga Jual Optimal</span>
+      </div>
+      <div class="login-feature-item">
+        <span class="fi-bullet">*</span>
+        <span>Laporan & Cetak PDF Otomatis</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kanan: Form Login -->
+  <div class="login-right">
+    <div class="login-form-box">
+
+      <div class="login-welcome-tag">Akses Sistem</div>
+      <h2>Masuk ke Dashboard</h2>
+      <p>Masukkan kredensial Anda untuk melanjutkan</p>
+
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" placeholder="Masukkan username">
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Masukkan password">
+      </div>
+
+      <label for="view-app" class="btn-login">Masuk ke Sistem</label>
+
+      <div class="login-divider">Info Sistem</div>
+
+      <div class="login-info-box">
+        Digunakan oleh admin <strong>UMKM Bakso Onny</strong> untuk
+        menentukan harga jual menggunakan metode <strong>SAW</strong>.
+      </div>
+
+      <div class="login-footer">
+        &copy; 2026 UMKM Bakso Onny &mdash; Powered by Metode SAW
+      </div>
+
+    </div>
+  </div>
+
+</div><!-- /view-login-page -->
+
+
+<!-- ============================================================
+     HALAMAN APLIKASI
+     ============================================================ -->
+<div class="view-app-page">
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-title">SPK Bakso</div>
+      <div class="logo-sub">UMKM Bakso Onny</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="sidebar-section-label">Menu Utama</div>
+      <label for="tab-dashboard">Dashboard</label>
+
+      <div class="sidebar-section-label">Data Master</div>
+      <label for="tab-produk">Produk &amp; HPP</label>
+      <label for="tab-kriteria">Kriteria</label>
+      <label for="tab-bobot">Bobot Kriteria</label>
+      <label for="tab-alternatif">Alternatif Harga</label>
+      <label for="tab-penilaian">Penilaian</label>
+
+      <div class="sidebar-section-label">Perhitungan SAW</div>
+      <label for="tab-saw">Perhitungan SAW</label>
+      <label for="tab-harjual">Perkiraan Harga Jual</label>
+      <label for="tab-laporan">Laporan &amp; Cetak</label>
+
+      <div class="sidebar-section-label">Akun</div>
+      <label for="view-login" style="color:#888888;">Logout</label>
+    </nav>
+  </aside>
+
+  <!-- KONTEN UTAMA -->
+  <main class="main-content">
+
+    <!-- =========================================================
+         DASHBOARD
+         ========================================================= -->
+    <section class="panel panel-dashboard">
+
+      <div class="topbar">
+        <div>
+          <h5>Dashboard</h5>
+          <small>SPK Harga Jual - Metode SAW</small>
+        </div>
+        <span class="badge-admin">admin</span>
+      </div>
+
+      <div class="welcome-banner">
+        <div>
+          <h2>Selamat datang, <strong>admin</strong></h2>
+          <p>SPK Penentuan Harga Jual Produk Bakso — <strong>Simple Additive Weighting (SAW)</strong></p>
+        </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Total Produk</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Total Kriteria</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Total Alternatif</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">12</div>
+          <div class="stat-label">Data Penilaian</div>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Tentang UMKM Bakso Onny</h3>
+        <p class="page-subtitle">Informasi singkat mengenai usaha ini</p>
+        <hr class="page-divider">
+        <p style="font-size:11px; color:#444444; line-height:1.6; margin-bottom:8px;">
+          <strong>UMKM Bakso Onny</strong> adalah usaha kuliner penjualan bakso.
+          Permasalahan utama: menentukan harga jual yang sesuai biaya produksi, permintaan pasar,
+          keuntungan, dan daya beli konsumen.
+        </p>
+        <p style="font-size:11px; color:#444444; line-height:1.6;">
+          Website ini dibangun sebagai <strong>SPK</strong> menggunakan metode
+          <strong>SAW</strong> untuk menentukan harga jual terbaik secara objektif.
+        </p>
+        <div class="quick-links">
+          <label for="tab-saw" class="btn-tambah">Hitung SAW</label>
+          <label for="tab-laporan" class="btn">Lihat Laporan</label>
+          <label for="tab-penilaian" class="btn">Input Penilaian</label>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         PRODUK & HPP
+         ========================================================= -->
+    <section class="panel panel-produk">
+
+      <div class="topbar">
+        <div>
+          <h5>Data Produk &amp; HPP</h5>
+          <small>Kelola daftar produk dan Harga Pokok Penjualan</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <div class="card-header-row">
+          <div>
+            <h3>Daftar Produk</h3>
+            <p class="page-subtitle" style="margin-bottom:0;">Produk yang dihitung penetapan harga jualnya</p>
+          </div>
+          <a href="#" class="btn-tambah">+ Tambah Produk</a>
+        </div>
+        <hr class="page-divider">
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th style="width:35px">No</th>
+                <th>Kode</th>
+                <th>Nama Produk</th>
+                <th>Deskripsi</th>
+                <th>HPP</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>PRD001</strong></td>
+                <td class="text-left">Bakso Biasa</td>
+                <td class="text-left">Bakso daging sapi, ukuran sedang</td>
+                <td><strong>Rp 12.000</strong></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>PRD002</strong></td>
+                <td class="text-left">Bakso Urat</td>
+                <td class="text-left">Bakso campuran urat sapi</td>
+                <td><strong>Rp 14.000</strong></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>PRD003</strong></td>
+                <td class="text-left">Bakso Telur</td>
+                <td class="text-left">Bakso isi telur puyuh</td>
+                <td><strong>Rp 16.000</strong></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td><td><strong>PRD004</strong></td>
+                <td class="text-left">Bakso Jumbo</td>
+                <td class="text-left">Bakso ukuran besar premium</td>
+                <td><strong>Rp 20.000</strong></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Form Tambah (compact inline) -->
+      <div class="page-card">
+        <h3>Tambah Produk Baru</h3>
+        <p class="page-subtitle">Isi form berikut untuk menambahkan produk</p>
+        <hr class="page-divider">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0 16px; max-width:520px;">
+          <div class="form-group-inline">
+            <label>Kode Produk</label>
+            <input type="text" class="form-input" placeholder="Contoh: PRD005">
+          </div>
+          <div class="form-group-inline">
+            <label>Nama Produk</label>
+            <input type="text" class="form-input" placeholder="Nama produk">
+          </div>
+          <div class="form-group-inline">
+            <label>Deskripsi</label>
+            <input type="text" class="form-input" placeholder="Deskripsi singkat">
+          </div>
+          <div class="form-group-inline">
+            <label>HPP Produk (Rp)</label>
+            <input type="number" class="form-input" placeholder="Contoh: 15000">
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn-tambah">Simpan Produk</button>
+          <button class="btn-batal">Batal</button>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         KRITERIA
+         ========================================================= -->
+    <section class="panel panel-kriteria">
+
+      <div class="topbar">
+        <div>
+          <h5>Data Kriteria</h5>
+          <small>Kelola kriteria yang digunakan dalam perhitungan SAW</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <div class="card-header-row">
+          <div>
+            <h3>Daftar Kriteria</h3>
+            <p class="page-subtitle" style="margin-bottom:0;">Kode kriteria dibuat otomatis (C1, C2, dst.)</p>
+          </div>
+          <a href="#" class="btn-tambah">+ Tambah Kriteria</a>
+        </div>
+        <hr class="page-divider">
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th style="width:35px">No</th>
+                <th>Kode</th>
+                <th>Nama Kriteria</th>
+                <th>Atribut</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>C1</strong></td>
+                <td class="text-left">Biaya Produksi</td>
+                <td><span class="badge-cost">Cost</span></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>C2</strong></td>
+                <td class="text-left">Permintaan Pasar</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>C3</strong></td>
+                <td class="text-left">Keuntungan yang Diharapkan</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>4</td><td><strong>C4</strong></td>
+                <td class="text-left">Daya Beli Konsumen</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Form Tambah Kriteria -->
+      <div class="page-card">
+        <h3>Tambah Kriteria Baru</h3>
+        <p class="page-subtitle">Isi form berikut untuk menambahkan kriteria</p>
+        <hr class="page-divider">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0 16px; max-width:420px;">
+          <div class="form-group-inline">
+            <label>Nama Kriteria</label>
+            <input type="text" class="form-input" placeholder="Nama kriteria">
+          </div>
+          <div class="form-group-inline">
+            <label>Atribut</label>
+            <select class="form-select">
+              <option>-- Pilih Atribut --</option>
+              <option>Benefit</option>
+              <option>Cost</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn-tambah">Simpan Kriteria</button>
+          <button class="btn-batal">Batal</button>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         BOBOT KRITERIA
+         ========================================================= -->
+    <section class="panel panel-bobot">
+
+      <div class="topbar">
+        <div>
+          <h5>Data Bobot Kriteria</h5>
+          <small>Atur bobot kriteria (total keseluruhan wajib tepat 100%)</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Kelola Bobot Kriteria</h3>
+        <p class="page-subtitle">Pastikan jumlah total persentase bobot = 100%</p>
+        <hr class="page-divider">
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th style="width:35px">No</th>
+                <th>Kode</th>
+                <th>Nama Kriteria</th>
+                <th>Bobot (%)</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>C1</strong></td>
+                <td class="text-left">Biaya Produksi</td>
+                <td><strong>30.00%</strong></td>
+                <td class="action-cell"><a href="#" class="btn-edit">Edit Bobot</a></td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>C2</strong></td>
+                <td class="text-left">Permintaan Pasar</td>
+                <td><strong>25.00%</strong></td>
+                <td class="action-cell"><a href="#" class="btn-edit">Edit Bobot</a></td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>C3</strong></td>
+                <td class="text-left">Keuntungan yang Diharapkan</td>
+                <td><strong>25.00%</strong></td>
+                <td class="action-cell"><a href="#" class="btn-edit">Edit Bobot</a></td>
+              </tr>
+              <tr>
+                <td>4</td><td><strong>C4</strong></td>
+                <td class="text-left">Daya Beli Konsumen</td>
+                <td><strong>20.00%</strong></td>
+                <td class="action-cell"><a href="#" class="btn-edit">Edit Bobot</a></td>
+              </tr>
+              <tr class="bobot-total-row">
+                <td colspan="3" style="text-align:right; padding-right:14px;">Total Bobot:</td>
+                <td><strong>100.00%</strong></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="alert-sukses" style="margin-top:10px;">
+          <strong>Valid:</strong> Total bobot sudah tepat 100%. Siap digunakan untuk perhitungan SAW.
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         ALTERNATIF HARGA
+         ========================================================= -->
+    <section class="panel panel-alternatif">
+
+      <div class="topbar">
+        <div>
+          <h5>Data Alternatif Harga</h5>
+          <small>Kelola pilihan alternatif harga jual yang dievaluasi dalam metode SAW</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <div class="card-header-row">
+          <div>
+            <h3>Daftar Alternatif Harga</h3>
+            <p class="page-subtitle" style="margin-bottom:0;">Alternatif penetapan harga yang diuji untuk setiap produk</p>
+          </div>
+          <div style="display:flex; gap:5px;">
+            <a href="#" class="btn-tambah">+ Tambah Alternatif</a>
+            <a href="#" class="btn">Pulihkan</a>
+          </div>
+        </div>
+        <hr class="page-divider">
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th style="width:35px">No</th>
+                <th>Kode</th>
+                <th>Nama Alternatif</th>
+                <th>Deskripsi</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>A1</strong></td>
+                <td class="text-left">Harga Normal</td>
+                <td class="text-left">Harga standar sesuai pasar</td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>A2</strong></td>
+                <td class="text-left">Harga Promosi</td>
+                <td class="text-left">Harga diskon untuk menarik pembeli</td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>A3</strong></td>
+                <td class="text-left">Harga Premium</td>
+                <td class="text-left">Harga lebih tinggi untuk segmen atas</td>
+                <td class="action-cell">
+                  <a href="#" class="btn-edit">Edit</a>
+                  <a href="#" class="btn-hapus">Hapus</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         PENILAIAN
+         ========================================================= -->
+    <section class="panel panel-penilaian">
+
+      <div class="topbar">
+        <div>
+          <h5>Manajemen Penilaian Alternatif</h5>
+          <small>Input matriks keputusan untuk setiap alternatif pada tiap kriteria</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Matriks Penilaian Alternatif</h3>
+        <p class="page-subtitle">Nilai parameter keputusan yang akan dihitung dengan metode SAW</p>
+        <hr class="page-divider">
+
+        <div class="quick-fill-box">
+          <div class="qf-header">
+            <span>Pengisian Cepat (Batch Fill)</span>
+            <button class="btn">Auto-Isi C1 dari HPP</button>
+          </div>
+          <div class="quick-fill-row">
+            <div class="qf-item">
+              <span class="qf-label">C1:</span>
+              <input type="number" placeholder="Nilai...">
+              <button class="btn-edit">Terapkan</button>
+            </div>
+            <div class="qf-item">
+              <span class="qf-label">C2:</span>
+              <input type="number" placeholder="Nilai...">
+              <button class="btn-edit">Terapkan</button>
+            </div>
+            <div class="qf-item">
+              <span class="qf-label">C3:</span>
+              <input type="number" placeholder="Nilai...">
+              <button class="btn-edit">Terapkan</button>
+            </div>
+            <div class="qf-item">
+              <span class="qf-label">C4:</span>
+              <input type="number" placeholder="Nilai...">
+              <button class="btn-edit">Terapkan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th style="width:35px">No</th>
+                <th>Kode</th>
+                <th class="text-left">Alternatif (Harga Jual)</th>
+                <th>C1<br><span style="font-weight:400;font-size:9px;">(Biaya Prod.)</span></th>
+                <th>C2<br><span style="font-weight:400;font-size:9px;">(Permintaan)</span></th>
+                <th>C3<br><span style="font-weight:400;font-size:9px;">(Keuntungan)</span></th>
+                <th>C4<br><span style="font-weight:400;font-size:9px;">(Daya Beli)</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>A1</strong></td>
+                <td class="text-left"><strong>Harga Normal</strong></td>
+                <td><input type="number" class="input-nilai" value="12000"></td>
+                <td><input type="number" class="input-nilai" value="75"></td>
+                <td><input type="number" class="input-nilai" value="20"></td>
+                <td><input type="number" class="input-nilai" value="80"></td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>A2</strong></td>
+                <td class="text-left"><strong>Harga Promosi</strong></td>
+                <td><input type="number" class="input-nilai" value="12000"></td>
+                <td><input type="number" class="input-nilai" value="90"></td>
+                <td><input type="number" class="input-nilai" value="10"></td>
+                <td><input type="number" class="input-nilai" value="95"></td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>A3</strong></td>
+                <td class="text-left"><strong>Harga Premium</strong></td>
+                <td><input type="number" class="input-nilai" value="12000"></td>
+                <td><input type="number" class="input-nilai" value="60"></td>
+                <td><input type="number" class="input-nilai" value="35"></td>
+                <td><input type="number" class="input-nilai" value="55"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="form-actions" style="justify-content:flex-end;">
+          <button class="btn-hapus">Reset Semua</button>
+          <button class="btn-tambah">Simpan Perubahan</button>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         PERHITUNGAN SAW
+         ========================================================= -->
+    <section class="panel panel-saw">
+
+      <div class="topbar">
+        <div>
+          <h5>Perhitungan SAW</h5>
+          <small>Matriks keputusan, normalisasi, dan perangkingan preferensi alternatif</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Perhitungan Simple Additive Weighting (SAW)</h3>
+        <p class="page-subtitle">Tahapan kalkulasi dan hasil perangkingan seluruh alternatif harga jual</p>
+        <hr class="page-divider">
+
+        <div class="saw-grid">
+
+          <!-- Kiri: Step 1 & 2 -->
+          <div>
+            <div class="saw-section-title">
+              <span class="saw-step-badge">1</span>
+              Data Kriteria &amp; Bobot (W)
+            </div>
+            <div class="table-wrapper">
+              <table class="spk-table">
+                <thead>
+                  <tr>
+                    <th>Kode</th><th>Nama Kriteria</th><th>Atribut</th><th>W</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>C1</strong></td>
+                    <td class="text-left">Biaya Produksi</td>
+                    <td><span class="badge-cost">Cost</span></td>
+                    <td><strong>0.30</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>C2</strong></td>
+                    <td class="text-left">Permintaan Pasar</td>
+                    <td><span class="badge-benefit">Benefit</span></td>
+                    <td><strong>0.25</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>C3</strong></td>
+                    <td class="text-left">Keuntungan Diharapkan</td>
+                    <td><span class="badge-benefit">Benefit</span></td>
+                    <td><strong>0.25</strong></td>
+                  </tr>
+                  <tr>
+                    <td><strong>C4</strong></td>
+                    <td class="text-left">Daya Beli Konsumen</td>
+                    <td><span class="badge-benefit">Benefit</span></td>
+                    <td><strong>0.20</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="saw-section-title" style="margin-top:12px;">
+              <span class="saw-step-badge">2</span>
+              Matriks Keputusan (X)
+            </div>
+            <div class="table-wrapper">
+              <table class="spk-table">
+                <thead>
+                  <tr>
+                    <th>Alternatif</th><th>C1</th><th>C2</th><th>C3</th><th>C4</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-left"><strong>A1</strong> - Harga Normal</td>
+                    <td>12000</td><td>75</td><td>20</td><td>80</td>
+                  </tr>
+                  <tr>
+                    <td class="text-left"><strong>A2</strong> - Harga Promosi</td>
+                    <td>12000</td><td>90</td><td>10</td><td>95</td>
+                  </tr>
+                  <tr>
+                    <td class="text-left"><strong>A3</strong> - Harga Premium</td>
+                    <td>12000</td><td>60</td><td>35</td><td>55</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Kanan: Step 3 & 4 -->
+          <div>
+            <div class="saw-section-title">
+              <span class="saw-step-badge">3</span>
+              Matriks Normalisasi (R)
+            </div>
+            <div class="table-wrapper">
+              <table class="spk-table">
+                <thead>
+                  <tr>
+                    <th>Alternatif</th><th>R C1</th><th>R C2</th><th>R C3</th><th>R C4</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-left"><strong>A1</strong> - Harga Normal</td>
+                    <td>1.0000</td><td>0.8333</td><td>0.5714</td><td>0.8421</td>
+                  </tr>
+                  <tr>
+                    <td class="text-left"><strong>A2</strong> - Harga Promosi</td>
+                    <td>1.0000</td><td>1.0000</td><td>0.2857</td><td>1.0000</td>
+                  </tr>
+                  <tr>
+                    <td class="text-left"><strong>A3</strong> - Harga Premium</td>
+                    <td>1.0000</td><td>0.6667</td><td>1.0000</td><td>0.5789</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="saw-section-title" style="margin-top:12px;">
+              <span class="saw-step-badge">4</span>
+              Nilai Preferensi &amp; Perangkingan (V)
+            </div>
+            <div class="table-wrapper">
+              <table class="spk-table">
+                <thead>
+                  <tr>
+                    <th>Rank</th><th>Kode</th><th>Nama Alternatif</th>
+                    <th>Nilai V</th><th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>1</strong></td><td><strong>A2</strong></td>
+                    <td class="text-left">Harga Promosi</td>
+                    <td><strong>0.8571</strong></td>
+                    <td><span class="badge-rekomendasi">Terbaik</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>2</strong></td><td><strong>A1</strong></td>
+                    <td class="text-left">Harga Normal</td>
+                    <td><strong>0.8291</strong></td>
+                    <td>-</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3</strong></td><td><strong>A3</strong></td>
+                    <td class="text-left">Harga Premium</td>
+                    <td><strong>0.8084</strong></td>
+                    <td>-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div><!-- /saw-grid -->
+
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         PERKIRAAN HARGA JUAL
+         ========================================================= -->
+    <section class="panel panel-harjual">
+
+      <div class="topbar">
+        <div>
+          <h5>Perkiraan Harga Jual</h5>
+          <small>Estimasi harga jual optimal berdasarkan hasil perhitungan SAW</small>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Perkiraan Harga Jual Produk Bakso</h3>
+        <p class="page-subtitle">Rumus: Harga Jual = HPP &times; (1 + Vi) &mdash; Vi adalah Nilai Preferensi SAW</p>
+        <hr class="page-divider">
+
+        <div class="info-box" style="margin-bottom:10px;">
+          Hasil di bawah menunjukkan estimasi harga jual tiap produk. <strong>Rekomendasi</strong> = alternatif dengan nilai preferensi tertinggi (A2 - Harga Promosi, V = 0.8571).
+        </div>
+
+        <!-- Kartu Produk: 2 kolom -->
+        <div class="harjual-grid">
+          <div class="harjual-card">
+            <div class="harjual-card-header">PRD001 - Bakso Biasa &nbsp;|&nbsp; HPP: Rp 12.000</div>
+            <div class="harjual-card-body">
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank rank-1">1</span>
+                  <div><strong>A2 - Harga Promosi</strong><br><small style="color:#888;">V = 0.8571</small></div>
+                </div>
+                <div style="text-align:right;">
+                  <strong>Rp 22.285</strong><br>
+                  <span class="badge-rekomendasi">Rekomendasi</span>
+                </div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">2</span>
+                  <div><strong>A1 - Harga Normal</strong><br><small style="color:#888;">V = 0.8291</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 21.949</strong></div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">3</span>
+                  <div><strong>A3 - Harga Premium</strong><br><small style="color:#888;">V = 0.8084</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 21.701</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="harjual-card">
+            <div class="harjual-card-header">PRD002 - Bakso Urat &nbsp;|&nbsp; HPP: Rp 14.000</div>
+            <div class="harjual-card-body">
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank rank-1">1</span>
+                  <div><strong>A2 - Harga Promosi</strong><br><small style="color:#888;">V = 0.8571</small></div>
+                </div>
+                <div style="text-align:right;">
+                  <strong>Rp 25.999</strong><br>
+                  <span class="badge-rekomendasi">Rekomendasi</span>
+                </div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">2</span>
+                  <div><strong>A1 - Harga Normal</strong><br><small style="color:#888;">V = 0.8291</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 25.607</strong></div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">3</span>
+                  <div><strong>A3 - Harga Premium</strong><br><small style="color:#888;">V = 0.8084</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 25.317</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="harjual-card">
+            <div class="harjual-card-header">PRD003 - Bakso Telur &nbsp;|&nbsp; HPP: Rp 16.000</div>
+            <div class="harjual-card-body">
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank rank-1">1</span>
+                  <div><strong>A2 - Harga Promosi</strong><br><small style="color:#888;">V = 0.8571</small></div>
+                </div>
+                <div style="text-align:right;">
+                  <strong>Rp 29.713</strong><br>
+                  <span class="badge-rekomendasi">Rekomendasi</span>
+                </div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">2</span>
+                  <div><strong>A1 - Harga Normal</strong><br><small style="color:#888;">V = 0.8291</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 29.265</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="harjual-card">
+            <div class="harjual-card-header">PRD004 - Bakso Jumbo &nbsp;|&nbsp; HPP: Rp 20.000</div>
+            <div class="harjual-card-body">
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank rank-1">1</span>
+                  <div><strong>A2 - Harga Promosi</strong><br><small style="color:#888;">V = 0.8571</small></div>
+                </div>
+                <div style="text-align:right;">
+                  <strong>Rp 37.142</strong><br>
+                  <span class="badge-rekomendasi">Rekomendasi</span>
+                </div>
+              </div>
+              <div class="hj-row">
+                <div style="display:flex;align-items:center;gap:7px;">
+                  <span class="hj-rank">2</span>
+                  <div><strong>A1 - Harga Normal</strong><br><small style="color:#888;">V = 0.8291</small></div>
+                </div>
+                <div style="text-align:right;"><strong>Rp 36.582</strong></div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /harjual-grid -->
+
+        <!-- Rekap Tabel -->
+        <h3 style="font-size:11px; margin:12px 0 6px;">Rekap Harga Jual Terbaik</h3>
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th>No</th><th>Kode</th><th>Nama Produk</th>
+                <th>HPP</th><th>Alternatif Terbaik</th>
+                <th>Vi</th><th>Harga Jual Rekomendasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>PRD001</strong></td>
+                <td class="text-left">Bakso Biasa</td>
+                <td>Rp 12.000</td><td>A2 - Harga Promosi</td>
+                <td>0.8571</td><td><strong>Rp 22.285</strong></td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>PRD002</strong></td>
+                <td class="text-left">Bakso Urat</td>
+                <td>Rp 14.000</td><td>A2 - Harga Promosi</td>
+                <td>0.8571</td><td><strong>Rp 25.999</strong></td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>PRD003</strong></td>
+                <td class="text-left">Bakso Telur</td>
+                <td>Rp 16.000</td><td>A2 - Harga Promosi</td>
+                <td>0.8571</td><td><strong>Rp 29.713</strong></td>
+              </tr>
+              <tr>
+                <td>4</td><td><strong>PRD004</strong></td>
+                <td class="text-left">Bakso Jumbo</td>
+                <td>Rp 20.000</td><td>A2 - Harga Promosi</td>
+                <td>0.8571</td><td><strong>Rp 37.142</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="form-actions" style="justify-content:flex-end; margin-top:10px;">
+          <button class="btn-cetak">Cetak / Export PDF</button>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =========================================================
+         LAPORAN & CETAK
+         ========================================================= -->
+    <section class="panel panel-laporan">
+
+      <div class="topbar">
+        <div>
+          <h5>Laporan &amp; Cetak</h5>
+          <small>Tampilkan dan cetak laporan hasil perhitungan SPK SAW</small>
+        </div>
+        <button class="btn-cetak">Cetak Laporan</button>
+      </div>
+
+      <div class="page-card">
+        <h3>Pilih Jenis Laporan</h3>
+        <p class="page-subtitle">Klik tab untuk menampilkan laporan yang diinginkan</p>
+        <div class="laporan-tabs">
+          <span class="laporan-tab active">1. Data Kriteria &amp; Bobot</span>
+          <span class="laporan-tab">2. Matriks Keputusan</span>
+          <span class="laporan-tab">3. Matriks Normalisasi</span>
+          <span class="laporan-tab">4. Nilai Preferensi</span>
+          <span class="laporan-tab">5. Perkiraan Harga Jual</span>
+          <span class="laporan-tab">6. Laporan Lengkap</span>
+        </div>
+      </div>
+
+      <div class="page-card">
+        <h3>Laporan 1: Data Kriteria &amp; Bobot</h3>
+        <p class="page-subtitle">Semua kriteria yang digunakan beserta nilai bobot masing-masing</p>
+        <hr class="page-divider">
+        <div class="table-wrapper">
+          <table class="spk-table">
+            <thead>
+              <tr>
+                <th>No</th><th>Kode</th><th>Nama Kriteria</th>
+                <th>Atribut</th><th>Bobot (%)</th><th>Bobot Desimal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td><td><strong>C1</strong></td>
+                <td class="text-left">Biaya Produksi</td>
+                <td><span class="badge-cost">Cost</span></td>
+                <td>30.00%</td><td>0.3000</td>
+              </tr>
+              <tr>
+                <td>2</td><td><strong>C2</strong></td>
+                <td class="text-left">Permintaan Pasar</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td>25.00%</td><td>0.2500</td>
+              </tr>
+              <tr>
+                <td>3</td><td><strong>C3</strong></td>
+                <td class="text-left">Keuntungan yang Diharapkan</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td>25.00%</td><td>0.2500</td>
+              </tr>
+              <tr>
+                <td>4</td><td><strong>C4</strong></td>
+                <td class="text-left">Daya Beli Konsumen</td>
+                <td><span class="badge-benefit">Benefit</span></td>
+                <td>20.00%</td><td>0.2000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="form-actions" style="justify-content:flex-end; margin-top:10px;">
+          <button class="btn-cetak">Cetak Laporan Ini</button>
+          <button class="btn">Export Excel</button>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div><!-- /app-layout -->
+</div><!-- /view-app-page -->
+
+</body>
+</html>
