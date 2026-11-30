@@ -1,0 +1,20 @@
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
